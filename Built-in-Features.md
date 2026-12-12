@@ -104,5 +104,3 @@ Crim+ also includes an audio engine.
 For more information, see [[Audio Engine]].
 
 ---
-
-**Next:** [[Display Engine]]
