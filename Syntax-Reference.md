@@ -100,5 +100,3 @@ crim --explain "path/to/program.crim"
 Some features may only have Crim+ representations, and certain Python equivalents may be approximations.
 
 ---
-
-**Next:** [[Built-in Features]]
