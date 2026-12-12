@@ -45,5 +45,3 @@ This format provides a way to distribute module files together in a package.
 - [[Syntax Reference]]
 
 ---
-
-**Next:** [[CDSL]]
