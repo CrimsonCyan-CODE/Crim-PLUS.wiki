@@ -42,5 +42,3 @@ The display engine can be used to build interactive projects, including games an
 - [[Rose Modules]]
 
 ---
-
-**Next:** [[Audio Engine]]
