@@ -31,5 +31,3 @@ For more information, see [[Display Engine]].
 - [[Built-in Features]]
 
 ---
-
-**Next:** [[Rose Modules]]
