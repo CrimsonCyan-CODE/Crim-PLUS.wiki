@@ -20,7 +20,12 @@ See [[Rose Modules]] for more information.
 
 The package manager is part of the Crim+ development ecosystem.
 
-> Add the confirmed package manager commands and usage examples here.
+```
+rose install
+```
+```
+rose search
+```
 
 ## 🔗 Related Pages
 
