@@ -35,5 +35,3 @@ rose search
 - [[CLI Reference]]
 
 ---
-
-**Next:** [[VS Code Extension]]
