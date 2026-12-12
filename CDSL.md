@@ -29,5 +29,3 @@ Potential uses include:
 - [[CLI Reference]]
 
 ---
-
-**Next:** [[Package Manager]]
