@@ -32,5 +32,3 @@ Audio manipulation can be useful for:
 - [[Built-in Features]]
 
 ---
-
-**Next:** [[Tilemaps]]
