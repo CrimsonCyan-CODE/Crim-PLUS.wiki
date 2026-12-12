@@ -71,5 +71,3 @@ If Crim+ does not launch after installation:
 For additional help, visit the [[Crim+ GitHub repository](https://github.com/CrimsonCyan-CODE/Crim-PLUS)](https://github.com/CrimsonCyan-CODE/Crim-PLUS).
 
 ---
-
-**Next:** [[Getting Started]]
